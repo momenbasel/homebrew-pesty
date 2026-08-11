@@ -1,6 +1,6 @@
 cask "pesty" do
-  version "1.1.0"
-  sha256 "ce9442af6a57585908b18edadfc2809812076168e1f82fd8a0f855b036ec0192"
+  version "1.2.0"
+  sha256 "4d89a945c128d5deec871475fd5e76ac08ad092f7c9f38bd22a5e517e3c56409"
 
   url "https://github.com/momenbasel/pesty/releases/download/v#{version}/Pesty-#{version}.dmg"
   name "Pesty"
